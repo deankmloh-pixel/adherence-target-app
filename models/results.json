@@ -1,0 +1,87 @@
+[
+  {
+    "model": "logistic_regression",
+    "accuracy": 0.5985052937512975,
+    "precision_nonadherent": 0.5985052937512975,
+    "recall_nonadherent": 1.0,
+    "f1_nonadherent": 0.7488311688311688,
+    "confusion_matrix": [
+      [
+        0,
+        1934
+      ],
+      [
+        0,
+        2883
+      ]
+    ]
+  },
+  {
+    "model": "decision_tree",
+    "accuracy": 0.7629229811085738,
+    "precision_nonadherent": 0.801733102253033,
+    "recall_nonadherent": 0.8022892819979188,
+    "f1_nonadherent": 0.8020110957004161,
+    "confusion_matrix": [
+      [
+        1362,
+        572
+      ],
+      [
+        570,
+        2313
+      ]
+    ]
+  },
+  {
+    "model": "extra_trees",
+    "accuracy": 0.7602242059373053,
+    "precision_nonadherent": 0.7650306748466258,
+    "recall_nonadherent": 0.865071106486299,
+    "f1_nonadherent": 0.8119811167182158,
+    "confusion_matrix": [
+      [
+        1168,
+        766
+      ],
+      [
+        389,
+        2494
+      ]
+    ]
+  },
+  {
+    "model": "random_forest",
+    "accuracy": 0.8173136807141375,
+    "precision_nonadherent": 0.9007603041216486,
+    "recall_nonadherent": 0.7807839056538328,
+    "f1_nonadherent": 0.8364920104050538,
+    "confusion_matrix": [
+      [
+        1686,
+        248
+      ],
+      [
+        632,
+        2251
+      ]
+    ]
+  },
+  {
+    "model": "gradient_boosting",
+    "accuracy": 0.8185592692547229,
+    "precision_nonadherent": 0.8943855516293678,
+    "recall_nonadherent": 0.7901491501907735,
+    "f1_nonadherent": 0.8390423572744015,
+    "confusion_matrix": [
+      [
+        1665,
+        269
+      ],
+      [
+        605,
+        2278
+      ]
+    ]
+  }
+]

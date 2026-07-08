@@ -1,0 +1,26 @@
+{
+  "feature_columns": [
+    "AGE",
+    "ANNUALCONTRIBUTION",
+    "ANNUALCLAIMAMOUNT",
+    "UNITSTOTAL",
+    "GENDER_M",
+    "SCHEMETYPE_MEDIUM",
+    "SCHEMETYPE_PREMIUM",
+    "DIAGNOSIS_HYPERTENSION",
+    "COVERTYPE_STANDARD",
+    "COMORBIDITY_NO_COMORBIDITY",
+    "COMPLICATIONDEVELOPMENT_NO_COMPLICATION"
+  ],
+  "bool_columns": [
+    "GENDER_M",
+    "SCHEMETYPE_MEDIUM",
+    "SCHEMETYPE_PREMIUM",
+    "DIAGNOSIS_HYPERTENSION",
+    "COVERTYPE_STANDARD",
+    "COMORBIDITY_NO_COMORBIDITY",
+    "COMPLICATIONDEVELOPMENT_NO_COMPLICATION"
+  ],
+  "target": "NONADHERENT (1 = predicted non-adherent / at-risk, 0 = predicted adherent)",
+  "production_model": "gradient_boosting"
+}
